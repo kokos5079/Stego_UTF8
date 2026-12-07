@@ -1,7 +1,7 @@
 *
 !.gitignore
 !README.md
-!/src/SimpleCipher.java
-!/src/StegoApp.java
-!/src/TextProcess.java
-!/src/StegoTest.java
+!SimpleCipher.java
+!StegoApp.java
+!TextProcess.java
+!StegoTest.java
